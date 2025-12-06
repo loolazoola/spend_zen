@@ -1,4 +1,4 @@
-# impulse_guard
+# spend_zen
 
 A new Flutter project.
 
